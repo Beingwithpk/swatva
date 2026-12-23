@@ -1,22 +1,35 @@
 [build-system]
-requires = ["setuptools>=61"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "swatva"
-version = "0.1.2"
+version = "0.1.3"
 description = "Find personal data in a small organization's own databases and files, for DPDP Act readiness. Runs locally; nothing leaves your machine."
 readme = "README.md"
-license = { text = "MIT" }
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [{ name = "Nirmal Chhodvadiya" }]
 requires-python = ">=3.10"
 dependencies = []
 keywords = ["privacy", "dpdp", "india", "data-protection", "pii", "data-discovery"]
 classifiers = [
-    "Programming Language :: Python :: 3",
-    "License :: OSI Approved :: MIT License",
-    "Topic :: Security",
+    "Development Status :: 3 - Alpha",
     "Environment :: Console",
+    "Intended Audience :: Education",
+    "Intended Audience :: System Administrators",
+    "Natural Language :: English",
+    "Natural Language :: Hindi",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Security",
+    "Topic :: Utilities",
 ]
 
 [project.optional-dependencies]
@@ -28,6 +41,11 @@ swatva = "swatva.cli:main"
 
 [project.urls]
 Homepage = "https://swatva.org"
+"Try in browser" = "https://swatva.org/try.html"
+Source = "https://github.com/nirmalpatel008/swatva"
+Issues = "https://github.com/nirmalpatel008/swatva/issues"
+Changelog = "https://github.com/nirmalpatel008/swatva/blob/main/CHANGELOG.md"
+Sponsor = "https://github.com/sponsors/nirmalpatel008"
 
 [tool.setuptools]
 packages = ["swatva"]
