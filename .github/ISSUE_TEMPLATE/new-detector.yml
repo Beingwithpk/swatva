@@ -1,0 +1,38 @@
+name: New identifier or language
+description: Ask Swatva to recognise a new kind of personal data, or column names in another language.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Please use made-up values only.**
+  - type: input
+    id: what
+    attributes:
+      label: What should Swatva recognise?
+      placeholder: Voter ID (EPIC) numbers
+    validations:
+      required: true
+  - type: textarea
+    id: format
+    attributes:
+      label: Format
+      description: How the value is written, and a link to an official source if you have one.
+      placeholder: Three letters followed by seven digits, for example ABC1234567 (made up).
+    validations:
+      required: true
+  - type: textarea
+    id: columns
+    attributes:
+      label: Column names you've seen for it
+      description: In any language.
+      placeholder: |
+        voter_id
+        epic_no
+        મતદાર ઓળખ નં
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Can you help?
+      options:
+        - label: I'd like to open a pull request for this myself

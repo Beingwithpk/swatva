@@ -171,7 +171,7 @@ The plan is to build all of this **with** the colleges that use it. Their IT sta
 
 ## Contributing
 
-Issues and pull requests are welcome, especially:
+Issues and pull requests are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md) and the [good first issues](https://github.com/nirmalpatel008/swatva/labels/good%20first%20issue). We especially want:
 
 - detectors for identifiers we've missed (voter ID, driving licence, ration card, UDISE+ IDs)
 - better Gujarati, Hindi and other Indian-language support

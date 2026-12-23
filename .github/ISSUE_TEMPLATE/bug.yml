@@ -1,0 +1,32 @@
+name: Something broke
+description: Swatva crashed, showed an error, or the report looks wrong.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Please don't attach real files or paste real data.** Describe the file instead: its type, how many columns, and what the header row looks like.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include the full error message if there was one.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      placeholder: |
+        1. Run `swatva scan students.xlsx`
+        2. ...
+  - type: input
+    id: version
+    attributes:
+      label: Swatva version
+      description: Run `swatva --version`, or write "browser".
+  - type: input
+    id: system
+    attributes:
+      label: Operating system and Python version
+      placeholder: Windows 11, Python 3.12

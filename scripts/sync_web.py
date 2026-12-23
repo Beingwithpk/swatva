@@ -16,6 +16,22 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 MODULES = ["__init__.py", "detectors.py", "sources.py", "scanner.py", "report.py"]
 
+# Link preview tags for the sample report on swatva.org only. Reports people
+# make on their own machines stay free of them.
+SAMPLE_REPORT_META = (
+    '<link rel="canonical" href="https://swatva.org/sample-report.html">'
+    '<meta name="description" content="A sample Swatva report for a fake college: which tables and columns hold personal data, with every value masked.">'
+    '<meta property="og:type" content="website">'
+    '<meta property="og:site_name" content="Swatva">'
+    '<meta property="og:title" content="Sample Swatva report for a fake college">'
+    '<meta property="og:description" content="Which tables and columns hold personal data, with every value masked.">'
+    '<meta property="og:url" content="https://swatva.org/sample-report.html">'
+    '<meta property="og:image" content="https://swatva.org/og-card.png">'
+    '<meta property="og:image:width" content="1200">'
+    '<meta property="og:image:height" content="630">'
+    '<meta name="twitter:card" content="summary_large_image">'
+)
+
 
 def sync() -> None:
     dest = ROOT / "docs" / "try" / "swatva"
@@ -30,7 +46,8 @@ def sync() -> None:
     from swatva.scanner import scan
 
     result = scan([str(ROOT / "sample_data")])
-    (ROOT / "docs" / "sample-report.html").write_text(to_html(result, home_url="./"), encoding="utf-8")
+    page = to_html(result, home_url="./").replace("</title>", "</title>" + SAMPLE_REPORT_META, 1)
+    (ROOT / "docs" / "sample-report.html").write_text(page, encoding="utf-8")
     (ROOT / "docs" / "sample-report.md").write_text(to_markdown(result), encoding="utf-8")
     print("Rebuilt docs/sample-report.html and docs/sample-report.md")
 

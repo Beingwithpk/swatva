@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Try Swatva in your browser
+    url: https://swatva.org/try.html
+    about: Scan a file without installing anything. Nothing is uploaded.

@@ -1,0 +1,50 @@
+name: Wrong or missed result
+description: Swatva flagged something that isn't personal data, or missed something that is.
+labels: ["detection"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting this. **Please don't paste real personal data**, not even one row. Share column names and type made-up example values instead.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What happened?
+      options:
+        - It missed a column that holds personal data
+        - It flagged a column that isn't personal data
+        - It flagged the right column but called it the wrong type
+    validations:
+      required: true
+  - type: input
+    id: column
+    attributes:
+      label: Column name
+      description: Exactly as it appears in your file, in any language.
+      placeholder: stud_mob_no
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Made-up example values
+      description: Three to five invented values in the same format as the real ones.
+      placeholder: |
+        98XXXXXX12
+        +91 70000 00000
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: File type
+      options:
+        - Excel (.xlsx)
+        - CSV
+        - SQLite database
+        - Browser version on swatva.org
+  - type: input
+    id: version
+    attributes:
+      label: Swatva version
+      description: Run `swatva --version`, or write "browser".
