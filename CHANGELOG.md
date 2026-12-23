@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Detects Indian passport numbers when the column name says passport (English, Gujarati or Hindi).
+
 ## 0.1.2 (November 2026)
 
 - A redesigned report: a short written summary at the top, one table of what was found with advice for each kind of data, and a cleaner section for every table. It reads well on phones, in dark mode and when printed, and still makes no network requests.
