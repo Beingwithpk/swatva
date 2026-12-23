@@ -1,0 +1,39 @@
+# Creates Swatva's labels and first issues. Run it from the Actions tab.
+# Safe to run more than once: existing labels are updated, and an issue is
+# skipped if one with the same title already exists.
+name: set up labels and first issues
+
+on:
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Create or update labels
+        run: |
+          gh label create detection --color 1B2F7A --description "Wrong or missed results" --force
+          gh label create detector --color FFE36E --description "A new kind of personal data to recognise" --force
+          gh label create language --color 0E8A16 --description "Column names or text in an Indian language" --force
+
+      - name: Create first issues
+        run: |
+          for f in .github/first-issues/*.md; do
+            title=$(sed -n '1s/^title: //p' "$f")
+            labels=$(sed -n '2s/^labels: //p' "$f")
+            body=$(tail -n +4 "$f")
+            if gh issue list --state all --limit 200 --json title --jq '.[].title' | grep -Fxq "$title"; then
+              echo "Skipping, already exists: $title"
+            else
+              gh issue create --title "$title" --label "$labels" --body "$body"
+              echo "Created: $title"
+            fi
+          done
