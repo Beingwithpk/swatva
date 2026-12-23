@@ -1,9 +1,19 @@
 # Changelog
 
-## 0.1.2 (November 2026)
+## Unreleased
+
+- Five starter issues for new contributors: voter ID, ABHA health ID and passport detectors, Marathi column names, and a Gujarati quick start. See the [good first issues](https://github.com/nirmalpatel008/swatva/labels/good%20first%20issue).
+- A one-click GitHub Action that sets up the project's labels and starter issues.
+
+## 0.1.2 (released 23 December 2026)
+
+First tagged release on GitHub: [v0.1.2](https://github.com/nirmalpatel008/swatva/releases/tag/v0.1.2).
 
 - A redesigned report: a short written summary at the top, one table of what was found with advice for each kind of data, and a cleaner section for every table. It reads well on phones, in dark mode and when printed, and still makes no network requests.
 - Confidence is shown only when it is not high, so the tables stay quiet.
+- swatva.org: links to the DPDP Act and Rules, a questions section, one consistent layout across the page, and a preview card when the site is shared on LinkedIn, WhatsApp or X.
+- A contributing guide, issue forms that remind people never to share real data, and a pull request checklist.
+- Sponsorship through [GitHub Sponsors](https://github.com/sponsors/nirmalpatel008). Swatva stays free.
 
 ## 0.1.1 (November 2026)
 

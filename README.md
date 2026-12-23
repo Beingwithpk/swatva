@@ -1,6 +1,6 @@
 # Swatva
 
-[![tests](https://github.com/nirmalpatel008/swatva/actions/workflows/ci.yml/badge.svg)](https://github.com/nirmalpatel008/swatva/actions/workflows/ci.yml)
+[![tests](https://github.com/nirmalpatel008/swatva/actions/workflows/ci.yml/badge.svg)](https://github.com/nirmalpatel008/swatva/actions/workflows/ci.yml) [![release](https://img.shields.io/github/v/release/nirmalpatel008/swatva?color=1B2F7A)](https://github.com/nirmalpatel008/swatva/releases/latest)
 
 **Find the personal data your organization holds, on your own machine, for free.**
 
