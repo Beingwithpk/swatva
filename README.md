@@ -4,7 +4,7 @@
 
 **Find the personal data your organization holds, on your own machine, for free.**
 
-[Website](https://swatva.org) | [Try it in your browser](https://swatva.org/try.html) | [Sample report](https://swatva.org/sample-report.html) | [Changelog](CHANGELOG.md) | [Sponsor](https://github.com/sponsors/nirmalpatel008)
+[Website](https://swatva.org) | [Try it in your browser](https://swatva.org/try.html) | [Sample report](https://swatva.org/sample-report.html) | [Changelog](https://github.com/nirmalpatel008/swatva/blob/main/CHANGELOG.md) | [Sponsor](https://github.com/sponsors/nirmalpatel008)
 
 Swatva (स्वत्व, "what is one's own") is an open-source toolkit that helps small Indian organizations get ready for the Digital Personal Data Protection (DPDP) Act, 2023. It starts with colleges.
 
@@ -39,7 +39,7 @@ Personal data found in 6 table(s).
   82 record(s) in the sample belong to people under 18.
 ```
 
-See a full example in [`docs/sample-report.md`](docs/sample-report.md).
+See a full example in [`docs/sample-report.md`](https://github.com/nirmalpatel008/swatva/blob/main/docs/sample-report.md).
 
 ## The privacy promise
 
@@ -54,11 +54,13 @@ See a full example in [`docs/sample-report.md`](docs/sample-report.md).
 
 To run it on your own computer, you need Python 3.10 or newer.
 
-**Fastest way, no git needed:**
+**Install from PyPI:**
 
 ```bash
-pip install git+https://github.com/nirmalpatel008/swatva.git openpyxl
+pip install "swatva[excel]"
 ```
+
+The `[excel]` part adds Excel support. Leave it out if you only scan CSV files and databases.
 
 Download the [sample files](https://swatva.org/swatva-sample-data.zip) (all fake), unzip them, and run:
 
@@ -172,7 +174,7 @@ The plan is to build all of this **with** the colleges that use it. Their IT sta
 
 ## Contributing
 
-Issues and pull requests are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md) and the [good first issues](https://github.com/nirmalpatel008/swatva/labels/good%20first%20issue). We especially want:
+Issues and pull requests are welcome. Start with [CONTRIBUTING.md](https://github.com/nirmalpatel008/swatva/blob/main/CONTRIBUTING.md) and the [good first issues](https://github.com/nirmalpatel008/swatva/labels/good%20first%20issue). We especially want:
 
 - detectors for identifiers we've missed (voter ID, driving licence, ration card, UDISE+ IDs)
 - better Gujarati, Hindi and other Indian-language support
